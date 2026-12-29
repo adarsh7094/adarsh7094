@@ -136,7 +136,11 @@ I'm a full-stack software engineer who ships **complete products solo** — data
 
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/adarsh7094/adarsh7094/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adarsh7094/adarsh7094/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adarsh7094/adarsh7094/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/adarsh7094/adarsh7094/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
 </div>
 
 ---
