@@ -122,8 +122,10 @@ I'm a full-stack software engineer who ships **complete products solo** — data
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=adarsh7094&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adarsh7094&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=adarsh7094&theme=tokyonight" width="100%" alt="Profile details" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=adarsh7094&theme=tokyonight" alt="Repos per language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=adarsh7094&theme=tokyonight" alt="Most commit language" />
 
 <img src="https://streak-stats.demolab.com?user=adarsh7094&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
