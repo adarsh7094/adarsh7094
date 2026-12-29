@@ -1,17 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Adarsh%20Suradkar&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Software%20Engineer%20%C2%B7%20SaaS%20%26%20AI%20Product%20Builder&descAlignY=58&descSize=16" width="100%" alt="Header" />
+# 👋 Hi, I'm Adarsh Suradkar
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=900&color=2F81F7&center=true&vCenter=true&width=700&lines=I+build+production+SaaS+%26+AI+products;Next.js+%C2%B7+React+%C2%B7+TypeScript+%C2%B7+Node.js+%C2%B7+Python;Performance-obsessed%3A+321ms+%E2%86%92+25ms+median+latency;Idea+%E2%86%92+live+product+in+weeks" alt="Typing SVG" />
+### Full-Stack Software Engineer · SaaS & AI Product Builder
 
-<br/>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=I+build+production+SaaS+and+AI+products;Next.js+%7C+React+%7C+TypeScript+%7C+Node.js+%7C+Python;Performance-obsessed+full-stack+engineer;Idea+to+live+product+in+weeks)](https://github.com/adarsh7094)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-orincore.com-2F81F7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.orincore.com)
 [![Email](https://img.shields.io/badge/Email-contact%40orincore.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@orincore.com)
-[![Location](https://img.shields.io/badge/Badlapur%2C_Maharashtra-India-FF9933?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 ![Open to Work](https://img.shields.io/badge/Open_to-Product_Engineering_Roles-2EA44F?style=for-the-badge&logo=github&logoColor=white)
 
-<img src="https://komarev.com/ghpvc/?username=adarsh7094&label=Profile%20views&color=2F81F7&style=flat-square" alt="Profile views" />
+📍 Badlapur, Maharashtra, India
 
 </div>
 
@@ -130,7 +129,6 @@ I'm a full-stack software engineer who ships **complete products solo** — data
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=adarsh7094&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph" />
 
-<img src="https://github-profile-trophy.vercel.app/?username=adarsh7094&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6" alt="GitHub trophies" />
 
 </div>
 
@@ -155,6 +153,5 @@ I'm a full-stack software engineer who ships **complete products solo** — data
 [![Portfolio](https://img.shields.io/badge/🌐_orincore.com-2F81F7?style=for-the-badge)](https://www.orincore.com)
 [![Email](https://img.shields.io/badge/✉️_contact@orincore.com-EA4335?style=for-the-badge)](mailto:contact@orincore.com)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%" alt="Footer" />
 
 </div>
