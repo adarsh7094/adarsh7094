@@ -134,6 +134,11 @@ I'm a full-stack software engineer who ships **complete products solo** — data
 
 </div>
 
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/adarsh7094/adarsh7094/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation" />
+</div>
+
 ---
 
 ## 🎯 2027 Goals
